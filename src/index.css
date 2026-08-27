@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --color-primary-01: #FABB00;
+  --color-primary-02: #FFF9E6;
+  --color-accent-blue: #228BE6;
+  --color-accent-blue-hover: #1C7ED6;
+}
+
+:root {
+  --primary-01: #FABB00;
+  --primary-02: #FFF9E6;
+  --accent-blue: #228BE6;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  background-color: #F1F5F9; /* Slate-100 neutral canvas for clear card contrast */
+  color: #0F172A;
+}
+
+/* Base Card utility for high-contrast crisp boundary */
+.ui-card {
+  background-color: #FFFFFF;
+  border: 1px solid #CBD5E1; /* Slate-300 crisp border */
+  box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.05);
+}
+
+/* Animations */
+@keyframes fade-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.15s ease-out;
+}
